@@ -10,6 +10,9 @@ __pycache__/
 *.bin
 *.pt
 
+# document
+*.pdf
+
 # Distribution / packaging
 .Python
 build/
