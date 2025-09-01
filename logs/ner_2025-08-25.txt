@@ -1,0 +1,523 @@
+[2025-08-25 14:15:57] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][53] -INFO:  ### 将当前配置打印到日志文件中 
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  project_dir = D:\4_Study\BertWithPretrained-main
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  dataset_dir = D:\4_Study\BertWithPretrained-main\data\ChineseNER
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pretrained_model_dir = D:\4_Study\BertWithPretrained-main\bert_base_chinese
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  vocab_path = D:\4_Study\BertWithPretrained-main\bert_base_chinese\vocab.txt
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  device = cuda:0
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  train_file_path = D:\4_Study\BertWithPretrained-main\data\ChineseNER\example_train.txt
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  val_file_path = D:\4_Study\BertWithPretrained-main\data\ChineseNER\example_dev.txt
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  test_file_path = D:\4_Study\BertWithPretrained-main\data\ChineseNER\example_test.txt
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  model_save_dir = D:\4_Study\BertWithPretrained-main\cache
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  model_save_name = ner_model.pt
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  writer = <torch.utils.tensorboard.writer.SummaryWriter object at 0x000001BA9FF2DDC0>
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  logs_save_dir = D:\4_Study\BertWithPretrained-main\logs
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  split_sep =  
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  is_sample_shuffle = True
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  batch_size = 12
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  max_sen_len = None
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  epochs = 10
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  learning_rate = 1e-05
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  model_val_per_epoch = 2
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  entities = {'O': 0, 'B-ORG': 1, 'B-LOC': 2, 'B-PER': 3, 'I-ORG': 4, 'I-LOC': 5, 'I-PER': 6}
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  num_labels = 7
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  ignore_idx = -100
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  vocab_size = 21128
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  hidden_size = 768
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  num_hidden_layers = 12
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  num_attention_heads = 12
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  hidden_act = gelu
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  intermediate_size = 3072
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pad_token_id = 0
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  hidden_dropout_prob = 0.1
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  attention_probs_dropout_prob = 0.1
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  max_position_embeddings = 512
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  type_vocab_size = 2
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  initializer_range = 0.02
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  directionality = bidi
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pooler_fc_size = 768
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pooler_num_attention_heads = 12
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pooler_num_fc_layers = 3
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pooler_size_per_head = 128
+[2025-08-25 14:15:57] - [TaskForChineseNER.py][55] -INFO: ###  pooler_type = first_token_transform
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.embeddings.word_embeddings.weight赋值给bert_embeddings.word_embeddings.embedding.weight,参数形状为:torch.Size([21128, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.embeddings.position_embeddings.weight赋值给bert_embeddings.position_embeddings.embedding.weight,参数形状为:torch.Size([512, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.embeddings.token_type_embeddings.weight赋值给bert_embeddings.token_type_embeddings.embedding.weight,参数形状为:torch.Size([2, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.embeddings.LayerNorm.gamma赋值给bert_embeddings.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.embeddings.LayerNorm.beta赋值给bert_embeddings.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.query.weight赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.query.bias赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.key.weight赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.key.bias赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.value.weight赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.self.value.bias赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.output.dense.weight赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.output.dense.bias赋值给bert_encoder.bert_layers.0.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.0.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.0.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.intermediate.dense.weight赋值给bert_encoder.bert_layers.0.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.intermediate.dense.bias赋值给bert_encoder.bert_layers.0.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.output.dense.weight赋值给bert_encoder.bert_layers.0.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.output.dense.bias赋值给bert_encoder.bert_layers.0.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.0.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.0.output.LayerNorm.beta赋值给bert_encoder.bert_layers.0.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.query.weight赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.query.bias赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.key.weight赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.key.bias赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.value.weight赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.self.value.bias赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.output.dense.weight赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.output.dense.bias赋值给bert_encoder.bert_layers.1.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.1.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.1.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.intermediate.dense.weight赋值给bert_encoder.bert_layers.1.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.intermediate.dense.bias赋值给bert_encoder.bert_layers.1.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.output.dense.weight赋值给bert_encoder.bert_layers.1.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.output.dense.bias赋值给bert_encoder.bert_layers.1.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.1.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.1.output.LayerNorm.beta赋值给bert_encoder.bert_layers.1.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.query.weight赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.query.bias赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.key.weight赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.key.bias赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.value.weight赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.self.value.bias赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.output.dense.weight赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.output.dense.bias赋值给bert_encoder.bert_layers.2.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.2.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.2.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.intermediate.dense.weight赋值给bert_encoder.bert_layers.2.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.intermediate.dense.bias赋值给bert_encoder.bert_layers.2.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.output.dense.weight赋值给bert_encoder.bert_layers.2.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.output.dense.bias赋值给bert_encoder.bert_layers.2.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.2.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.2.output.LayerNorm.beta赋值给bert_encoder.bert_layers.2.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.query.weight赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.query.bias赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.key.weight赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.key.bias赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.value.weight赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.self.value.bias赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.output.dense.weight赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.output.dense.bias赋值给bert_encoder.bert_layers.3.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.3.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.3.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.intermediate.dense.weight赋值给bert_encoder.bert_layers.3.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.intermediate.dense.bias赋值给bert_encoder.bert_layers.3.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.output.dense.weight赋值给bert_encoder.bert_layers.3.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.output.dense.bias赋值给bert_encoder.bert_layers.3.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.3.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.3.output.LayerNorm.beta赋值给bert_encoder.bert_layers.3.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.query.weight赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.query.bias赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.key.weight赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.key.bias赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.value.weight赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.self.value.bias赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.output.dense.weight赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.output.dense.bias赋值给bert_encoder.bert_layers.4.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.4.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.4.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.intermediate.dense.weight赋值给bert_encoder.bert_layers.4.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.intermediate.dense.bias赋值给bert_encoder.bert_layers.4.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.output.dense.weight赋值给bert_encoder.bert_layers.4.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.output.dense.bias赋值给bert_encoder.bert_layers.4.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.4.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.4.output.LayerNorm.beta赋值给bert_encoder.bert_layers.4.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.query.weight赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.query.bias赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.key.weight赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.key.bias赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.value.weight赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.self.value.bias赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.output.dense.weight赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.output.dense.bias赋值给bert_encoder.bert_layers.5.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.5.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.5.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.intermediate.dense.weight赋值给bert_encoder.bert_layers.5.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.intermediate.dense.bias赋值给bert_encoder.bert_layers.5.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.output.dense.weight赋值给bert_encoder.bert_layers.5.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.output.dense.bias赋值给bert_encoder.bert_layers.5.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.5.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.5.output.LayerNorm.beta赋值给bert_encoder.bert_layers.5.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.query.weight赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.query.bias赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.key.weight赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.key.bias赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.value.weight赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.self.value.bias赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.output.dense.weight赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.output.dense.bias赋值给bert_encoder.bert_layers.6.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.6.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.6.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.intermediate.dense.weight赋值给bert_encoder.bert_layers.6.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.intermediate.dense.bias赋值给bert_encoder.bert_layers.6.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.output.dense.weight赋值给bert_encoder.bert_layers.6.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.output.dense.bias赋值给bert_encoder.bert_layers.6.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.6.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.6.output.LayerNorm.beta赋值给bert_encoder.bert_layers.6.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.query.weight赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.query.bias赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.key.weight赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.key.bias赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.value.weight赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.self.value.bias赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.output.dense.weight赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.output.dense.bias赋值给bert_encoder.bert_layers.7.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.7.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.7.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.intermediate.dense.weight赋值给bert_encoder.bert_layers.7.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.intermediate.dense.bias赋值给bert_encoder.bert_layers.7.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.output.dense.weight赋值给bert_encoder.bert_layers.7.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.output.dense.bias赋值给bert_encoder.bert_layers.7.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.7.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.7.output.LayerNorm.beta赋值给bert_encoder.bert_layers.7.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.query.weight赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.query.bias赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.key.weight赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.key.bias赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.value.weight赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.self.value.bias赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.output.dense.weight赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.output.dense.bias赋值给bert_encoder.bert_layers.8.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.8.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.8.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.intermediate.dense.weight赋值给bert_encoder.bert_layers.8.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.intermediate.dense.bias赋值给bert_encoder.bert_layers.8.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.output.dense.weight赋值给bert_encoder.bert_layers.8.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.output.dense.bias赋值给bert_encoder.bert_layers.8.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.8.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.8.output.LayerNorm.beta赋值给bert_encoder.bert_layers.8.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.query.weight赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.query.bias赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.key.weight赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.key.bias赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.value.weight赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.self.value.bias赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.output.dense.weight赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.output.dense.bias赋值给bert_encoder.bert_layers.9.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.9.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.9.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.intermediate.dense.weight赋值给bert_encoder.bert_layers.9.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.intermediate.dense.bias赋值给bert_encoder.bert_layers.9.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.output.dense.weight赋值给bert_encoder.bert_layers.9.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.output.dense.bias赋值给bert_encoder.bert_layers.9.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.9.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.9.output.LayerNorm.beta赋值给bert_encoder.bert_layers.9.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.query.weight赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.query.bias赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.key.weight赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.key.bias赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.value.weight赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.self.value.bias赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.output.dense.weight赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.output.dense.bias赋值给bert_encoder.bert_layers.10.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.10.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.10.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.intermediate.dense.weight赋值给bert_encoder.bert_layers.10.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.intermediate.dense.bias赋值给bert_encoder.bert_layers.10.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.output.dense.weight赋值给bert_encoder.bert_layers.10.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.output.dense.bias赋值给bert_encoder.bert_layers.10.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.10.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.10.output.LayerNorm.beta赋值给bert_encoder.bert_layers.10.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.query.weight赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.q_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.query.bias赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.q_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.key.weight赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.k_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.key.bias赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.k_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.value.weight赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.v_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.self.value.bias赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.v_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.output.dense.weight赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.out_proj.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.output.dense.bias赋值给bert_encoder.bert_layers.11.bert_attention.self.multi_head_attention.out_proj.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.11.bert_attention.output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.attention.output.LayerNorm.beta赋值给bert_encoder.bert_layers.11.bert_attention.output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.intermediate.dense.weight赋值给bert_encoder.bert_layers.11.bert_intermediate.dense.weight,参数形状为:torch.Size([3072, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.intermediate.dense.bias赋值给bert_encoder.bert_layers.11.bert_intermediate.dense.bias,参数形状为:torch.Size([3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.output.dense.weight赋值给bert_encoder.bert_layers.11.bert_output.dense.weight,参数形状为:torch.Size([768, 3072])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.output.dense.bias赋值给bert_encoder.bert_layers.11.bert_output.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.output.LayerNorm.gamma赋值给bert_encoder.bert_layers.11.bert_output.LayerNorm.weight,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.encoder.layer.11.output.LayerNorm.beta赋值给bert_encoder.bert_layers.11.bert_output.LayerNorm.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.pooler.dense.weight赋值给bert_pooler.dense.weight,参数形状为:torch.Size([768, 768])
+[2025-08-25 14:15:58] - [Bert.py][343] -DEBUG: ## 成功将参数:bert.pooler.dense.bias赋值给bert_pooler.dense.bias,参数形状为:torch.Size([768])
+[2025-08-25 14:15:58] - [Bert.py][353] -INFO: ## 注意，正在使用本地MyTransformer中的MyMultiHeadAttention实现，如需使用torch框架中的MultiHeadAttention模块可通过config.__dict__['use_torch_multi_head'] = True实现
+[2025-08-25 14:15:58] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-25 14:15:58] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\ChineseNER\cache_example_test_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-25 14:15:58] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.205s
+[2025-08-25 14:15:58] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-25 14:15:58] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\ChineseNER\cache_example_train_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-25 14:15:59] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.931s
+[2025-08-25 14:15:59] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-25 14:15:59] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\ChineseNER\cache_example_dev_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-25 14:16:00] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.177s
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[0/1739], Train loss :1.851, Train acc: 0.23276
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：从这个意义上说，搞好乡镇企业，也有利于搞活国有企业，促进整个国民经济进入良性循环。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	从:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	这个:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	意:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	义:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	上:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	搞:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	乡镇:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	也:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	有:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	于:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	搞:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	国有:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	促:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	整:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	循环:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：她善于博采众长，加以溶化，加工发展，无论是化装、表演、吐字、形象设计等，她都力求出新。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	她:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	于博:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	采:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	众:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	溶:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	化:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	发:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	无论:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	是:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	化:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	装:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	、:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	表:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	、:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	吐:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	字:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	、:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	形:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	象:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	等:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	她:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	都:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	力:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	出:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：近年来，研究又出现了另一种偏向，即抑革命而扬改良，甚至出现『革命不如改良，改良不如洋务，洋务不如洋人』的偏激论调。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	近:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	又:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	现:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	了:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	另:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	种:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	偏:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	向，即:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	抑:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	而:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	扬:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	改:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	出:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	现『:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	命:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	如:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	良:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	如:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	洋:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	洋:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	务:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	洋:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	人』:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	偏激:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	论:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	调:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：设立金融监督厅是日本金融改革的重要组成部分。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	设:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	融:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	监督厅是日:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	本:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	金:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	革:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的重:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	要:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	组成:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	部分:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：阳光集团为什么能做到又准又快呢？
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	阳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	光集团:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	什:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	么:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	能:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	做:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	准:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	又:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	快:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	呢？:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：据新华社北京5月11日电中国姑娘张晶和男选手田亮10日在佛罗里达举行的国际泳联跳水系列大奖赛美国站的比赛中，分别夺得女子三米跳板跳水的冠军和男子十米跳台跳水的亚军。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	据:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	华社:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	北:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	5月11日电:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	中:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	国:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	姑:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	娘张:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	晶:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	和:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	男:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	选手田亮10日:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	在:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	佛:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	里达:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	举:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	国:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	际:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	泳联:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	跳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	系列大奖赛:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	美:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	站:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	比:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	赛:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	中:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	分:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	别夺:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	得:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	女:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	子三:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	米:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	跳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	板:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	跳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	水:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	冠:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	军:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	和:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	男:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	子:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	十:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	米:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	跳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	台:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	跳:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	的:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：信上又说：“内疚于心，补过无从，惟有愧悔。”
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	信:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	上:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	又:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	说:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	：:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	“内:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	疚于心:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，补:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	过无:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	从:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，惟有:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	愧悔:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	”:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：樊爱国：中国有三亿个家庭，千千万万个动人故事，就发生在我们身边。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	樊爱:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	：:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	中:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	有三:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	个:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	庭:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	千千:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	万万:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	个:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	动:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	人:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	故:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	事:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	发生:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	我:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	们:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	边:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：不认识，摆起来才无顾忌，讲完各奔东西，彼此都是无名氏。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	不认识:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	起来:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	才:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	无:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	忌:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	讲:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	完:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	各:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	奔:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	西，彼:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	都:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	是:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	无名:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	氏:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	。:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][252] -INFO: 句子：截至目前，全区共收到群众举报官僚主义信件3500余封，接到举报电话1100余次，接待来访1500余人次。
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	截至:  ORG
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	全:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	区:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	收到群:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	举:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	报:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	僚:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	主:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	义:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	信:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	件:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	35:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	0:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	0余:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	封，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	接:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	举:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	报电:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	1:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	10:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	0余:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	，:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	来访:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	1:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	5:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	00余:  LOC
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	人:  PER
+[2025-08-25 14:16:01] - [TaskForChineseNER.py][258] -INFO: 	次。:  LOC
+[2025-08-25 14:16:09] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[20/1739], Train loss :0.279, Train acc: 0.94961
+[2025-08-25 14:16:17] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[40/1739], Train loss :0.327, Train acc: 0.91541
+[2025-08-25 14:16:24] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[60/1739], Train loss :0.135, Train acc: 0.96446
+[2025-08-25 14:16:32] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[80/1739], Train loss :0.313, Train acc: 0.87825
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[100/1739], Train loss :0.180, Train acc: 0.92829
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：但是近期英国的经济形势不是十分良好，英镑的利率水平也已经达到非常高的地步，几乎不存在再一次升息的可能。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	英国:  LOC
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	英:  LOC
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：上半场第12分钟，丹麦队小劳德鲁普右路下底传中，7号尼尔森在门前直接大力施射，球打在守门员身上入网。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	丹麦队:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	德鲁普:  PER
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	尼尔森:  PER
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：南斯拉夫队教练桑特拉奇：我既失望又高兴。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	南斯拉夫:  LOC
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	桑特拉奇:  PER
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：这些个体供血者多为农民，以卖血作为经济收入来源之一，文化素质低，一人持有多个身份证和供血证，哪里有卖血的机会，他们就出现在哪里。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：据法国国家信贷委员会的报告，1996年度比1995年度降低了9．4个百分点。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	法国:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	家:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	委员会:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：监测的62．5％的河段为Ⅲ类和优于Ⅲ类水质，29．2％的河段为Ⅳ类水质，其余河段为Ⅴ类和超Ⅴ类水质。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：嵊州市“农函大”到偏远的福坑口村，连续4年办了果树、家畜、蚕桑专业班，80％以上的农民参加了学习。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	嵊州市:  LOC
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	农:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	福坑口:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：金丝燕个体小、飞得高而快，肉眼几乎难以观察其行踪。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：6月19日上午7时30分，市中心开明农贸市场旁，7个出售活青蛙的地摊一字排开，每个摊主都有两大尼龙袋的青蛙。
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	心开明:  LOC
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][258] -INFO: 	贸:  ORG
+[2025-08-25 14:16:39] - [TaskForChineseNER.py][252] -INFO: 句子：这又可说是『得罪人』和帮助人的统一论。
+[2025-08-25 14:16:51] - [TaskForChineseNER.py][139] -INFO: Epoch: 0, Batch[120/1739], Train loss :0.101, Train acc: 0.9623

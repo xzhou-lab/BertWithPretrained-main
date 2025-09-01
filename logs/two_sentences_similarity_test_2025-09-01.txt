@@ -1,0 +1,217 @@
+[2025-09-01 20:52:52] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 20:52:52] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 20:52:53] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 20:52:53] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 20:52:53] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 20:52:54] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 20:52:54] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第二个测试句子
+[2025-09-01 20:52:54] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.2045
+[2025-09-01 21:00:32] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:00:32] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:00:33] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:00:33] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:00:33] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:00:33] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第二个测试句子
+[2025-09-01 21:00:33] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.2045
+[2025-09-01 21:01:03] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:01:03] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:01:04] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:01:04] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:01:04] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:01:04] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第二个测试句子
+[2025-09-01 21:01:04] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.8567
+[2025-09-01 21:02:36] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:02:36] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:02:36] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:02:37] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:02:37] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:02:37] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第一个测试句子
+[2025-09-01 21:02:37] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.2709
+[2025-09-01 21:03:56] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:03:56] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:03:57] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:03:57] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:03:57] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:03:57] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第一个测试句子
+[2025-09-01 21:03:57] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.2783
+[2025-09-01 21:04:22] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:04:22] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:04:23] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:04:23] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:04:23] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:04:23] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第一个测试句子
+[2025-09-01 21:04:23] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.7484
+[2025-09-01 21:04:44] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:04:44] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:04:45] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:04:45] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:04:45] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是第一个测试句子
+[2025-09-01 21:04:45] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是第二个测试句子
+[2025-09-01 21:04:45] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.5181
+[2025-09-01 21:05:06] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:05:06] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:05:07] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:05:07] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:05:07] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是测试句子
+[2025-09-01 21:05:07] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是测试句子
+[2025-09-01 21:05:07] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.3882
+[2025-09-01 21:18:30] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:18:30] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:18:32] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:18:32] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:18:32] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是测试句子
+[2025-09-01 21:18:32] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是测试句子
+[2025-09-01 21:18:32] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.3202
+[2025-09-01 21:18:41] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:18:41] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:18:42] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:18:42] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:18:42] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是测试句子
+[2025-09-01 21:18:42] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是测试句子
+[2025-09-01 21:18:42] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.3202
+[2025-09-01 21:20:35] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:20:35] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:20:36] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:20:36] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:20:37] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: 这是测试句子
+[2025-09-01 21:20:37] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: 这是测试句子
+[2025-09-01 21:20:37] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.3202
+[2025-09-01 21:20:51] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:20:51] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:20:53] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:20:53] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:20:53] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: abcd
+[2025-09-01 21:20:53] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: abcd
+[2025-09-01 21:20:53] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.5470
+[2025-09-01 21:23:47] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:23:47] - [test_two_sentences_similarity.py][102] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:23:48] - [test_two_sentences_similarity.py][46] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 21:23:49] - [test_two_sentences_similarity.py][54] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:23:49] - [test_two_sentences_similarity.py][65] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:23:49] - [test_two_sentences_similarity.py][88] -INFO: 
+## 句子1: abcd
+[2025-09-01 21:23:49] - [test_two_sentences_similarity.py][89] -INFO: ## 句子2: abcd
+[2025-09-01 21:23:49] - [test_two_sentences_similarity.py][90] -INFO: ## 预测相似度: 0.5470
+[2025-09-01 21:27:39] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:27:39] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:27:40] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:27:40] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:27:40] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: abcd
+[2025-09-01 21:27:40] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: abcd
+[2025-09-01 21:27:40] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.5470
+[2025-09-01 21:28:24] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:28:24] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:28:25] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:28:25] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:28:26] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: abcd
+[2025-09-01 21:28:26] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: abcd
+[2025-09-01 21:28:26] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.5470
+[2025-09-01 21:29:46] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:29:46] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:29:47] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:29:47] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:29:47] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: abcd
+[2025-09-01 21:29:47] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: abcd
+[2025-09-01 21:29:47] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.5470
+[2025-09-01 21:32:28] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:32:28] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:32:29] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:32:30] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:32:30] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: 今天天气很好
+[2025-09-01 21:32:30] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: 今天没下雨
+[2025-09-01 21:32:30] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.4926
+[2025-09-01 21:32:42] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:32:42] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:32:43] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:32:43] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:32:43] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: 今天天气很好
+[2025-09-01 21:32:43] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: 今天下大雨
+[2025-09-01 21:32:43] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.4708
+[2025-09-01 21:33:51] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:33:51] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:33:52] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:33:52] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:33:52] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: 中午申请的还没有信息
+[2025-09-01 21:33:52] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: 不能开通就不回信息了
+[2025-09-01 21:33:52] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.2011
+[2025-09-01 21:51:40] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:51:40] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:51:41] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:51:41] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:51:42] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: 中午申请的还没有信息
+[2025-09-01 21:51:42] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: 不能开通就不回信息了
+[2025-09-01 21:51:42] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.2011
+[2025-09-01 21:52:30] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 21:52:30] - [test_two_sentences_similarity.py][108] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 21:52:31] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 21:52:31] - [test_two_sentences_similarity.py][66] -INFO: ## 开始测试文本相似度
+[2025-09-01 21:52:32] - [test_two_sentences_similarity.py][94] -INFO: 
+## 句子1: 中午申请的还没有信息
+[2025-09-01 21:52:32] - [test_two_sentences_similarity.py][95] -INFO: ## 句子2: 不能开通就不回信息了
+[2025-09-01 21:52:32] - [test_two_sentences_similarity.py][96] -INFO: ## 预测相似度: 0.2011
+[2025-09-01 22:00:39] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:00:39] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:00:40] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:00:58] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:00:58] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:00:59] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:00:59] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:00:59] - [test_two_sentences_similarity.py][95] -INFO: 
+## 句子1: 中午申请的还没有信息
+[2025-09-01 22:00:59] - [test_two_sentences_similarity.py][96] -INFO: ## 句子2: 不能开通就不回信息了
+[2025-09-01 22:00:59] - [test_two_sentences_similarity.py][97] -INFO: ## 预测相似度: 0.2011
+[2025-09-01 22:04:20] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:04:20] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:04:21] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:04:21] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:04:21] - [test_two_sentences_similarity.py][95] -INFO: 
+## 句子1: 中午申请的还没有信息
+[2025-09-01 22:04:21] - [test_two_sentences_similarity.py][96] -INFO: ## 句子2: 不能开通就不回信息了
+[2025-09-01 22:04:21] - [test_two_sentences_similarity.py][97] -INFO: ## 预测相似度: 0.2011
+[2025-09-01 22:07:52] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:07:52] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:07:53] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:07:53] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:07:53] - [test_two_sentences_similarity.py][95] -INFO: 
+## 句子1: 贷款额度
+[2025-09-01 22:07:53] - [test_two_sentences_similarity.py][96] -INFO: ## 句子2: 单笔限额
+[2025-09-01 22:07:53] - [test_two_sentences_similarity.py][97] -INFO: ## 预测相似度: 0.3809
+[2025-09-01 22:08:54] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:08:54] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:08:55] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:08:55] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:14:39] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:14:39] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:14:40] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:14:40] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:14:40] - [test_two_sentences_similarity.py][95] -INFO: 
+## 句子1: 贷款额度
+[2025-09-01 22:14:40] - [test_two_sentences_similarity.py][96] -INFO: ## 句子2: 单笔限额
+[2025-09-01 22:14:40] - [test_two_sentences_similarity.py][97] -INFO: ## 预测相似度: 0.3809
+[2025-09-01 22:15:02] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 22:15:02] - [test_two_sentences_similarity.py][109] -INFO: ## 测试用例: 计算两个句子的相似度
+[2025-09-01 22:15:03] - [test_two_sentences_similarity.py][55] -INFO: ## 成功载入训练好的模型权重
+[2025-09-01 22:15:03] - [test_two_sentences_similarity.py][67] -INFO: ## 开始测试文本相似度
+[2025-09-01 22:15:03] - [test_two_sentences_similarity.py][95] -INFO: 
+## 句子1: 贷款额度
+[2025-09-01 22:15:03] - [test_two_sentences_similarity.py][96] -INFO: ## 句子2: 单笔限额
+[2025-09-01 22:15:03] - [test_two_sentences_similarity.py][97] -INFO: ## 预测相似度: 0.3809

@@ -1,0 +1,19 @@
+# 文本相似度API依赖项
+
+# FastAPI框架
+fastapi>=0.80.0
+
+# ASGI服务器
+uvicorn>=0.18.0
+
+# PyTorch深度学习框架
+torch>=1.11.0
+
+# Hugging Face Transformers库
+transformers>=4.18.0
+
+# 数据验证
+pydantic>=1.9.0
+
+# 其他可能需要的依赖
+numpy>=1.21.0

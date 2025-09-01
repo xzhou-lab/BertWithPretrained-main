@@ -1,0 +1,6 @@
+[2025-09-01 19:53:54] - [text_similarity_api.py][205] -INFO: 启动文本相似度计算API服务器...
+[2025-09-01 19:53:54] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-09-01 19:53:55] - [text_similarity_api.py][78] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-09-01 19:53:56] - [text_similarity_api.py][87] -INFO: ## 成功载入已有模型，准备进行预测......
+[2025-09-01 19:53:56] - [text_similarity_api.py][96] -INFO: 模型成功加载并移至设备: cuda:0
+[2025-09-01 19:53:56] - [text_similarity_api.py][97] -INFO: 文本相似度计算API已准备就绪

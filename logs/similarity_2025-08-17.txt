@@ -1,0 +1,162 @@
+[2025-08-17 10:51:33] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][59] -INFO:  ### 将当前配置打印到日志文件中 
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### project_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### dataset_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pretrained_model_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese\vocab.txt
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### device = cuda:0
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### train_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\train.csv
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### val_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\dev.csv
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### test_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\test.csv
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### model_save_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\cache
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### logs_save_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\logs
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### split_sep = ,
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### is_sample_shuffle = True
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### batch_size = 32
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### learning_rate = 1e-06
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### max_sen_len = None
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### num_labels = 1
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### epochs = 10
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### model_val_per_epoch = 2
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_size = 21128
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_size = 768
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### num_hidden_layers = 12
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### num_attention_heads = 12
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_act = gelu
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### intermediate_size = 3072
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pad_token_id = 0
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_dropout_prob = 0.1
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### attention_probs_dropout_prob = 0.1
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### max_position_embeddings = 512
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### type_vocab_size = 2
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### initializer_range = 0.02
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### directionality = bidi
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_fc_size = 768
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_attention_heads = 12
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_fc_layers = 3
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_size_per_head = 128
+[2025-08-17 10:51:33] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_type = first_token_transform
+[2025-08-17 10:51:35] - [TaskForTextSimilarity.py][74] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-08-17 10:51:37] - [TaskForTextSimilarity.py][113] -INFO: 使用设备: cuda:0
+[2025-08-17 10:51:37] - [TaskForTextSimilarity.py][114] -INFO: CUDA是否可用: True
+[2025-08-17 10:51:37] - [TaskForTextSimilarity.py][116] -INFO: GPU数量: 1
+[2025-08-17 10:51:37] - [TaskForTextSimilarity.py][117] -INFO: 当前GPU名称: NVIDIA GeForce RTX 2050
+[2025-08-17 10:51:37] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:51:37] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_test_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:51:37] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.125s
+[2025-08-17 10:51:37] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:51:37] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_train_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:51:45] - [data_helpers.py][143] -INFO: 数据预处理一共耗时8.075s
+[2025-08-17 10:51:45] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:51:45] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_dev_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:51:45] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.715s
+[2025-08-17 10:51:46] - [TaskForTextSimilarity.py][198] -ERROR: 模型前向传播出错: forward() got an unexpected keyword argument 'attention_mask1'
+[2025-08-17 10:52:28] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][59] -INFO:  ### 将当前配置打印到日志文件中 
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### project_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### dataset_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pretrained_model_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\bert_base_chinese\vocab.txt
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### device = cuda:0
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### train_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\train.csv
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### val_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\dev.csv
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### test_file_path = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\test.csv
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### model_save_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\cache
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### logs_save_dir = D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\logs
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### split_sep = ,
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### is_sample_shuffle = True
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### batch_size = 32
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### learning_rate = 1e-06
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### max_sen_len = None
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### num_labels = 1
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### epochs = 10
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### model_val_per_epoch = 2
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_size = 21128
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_size = 768
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### num_hidden_layers = 12
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### num_attention_heads = 12
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_act = gelu
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### intermediate_size = 3072
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pad_token_id = 0
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_dropout_prob = 0.1
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### attention_probs_dropout_prob = 0.1
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### max_position_embeddings = 512
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### type_vocab_size = 2
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### initializer_range = 0.02
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### directionality = bidi
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_fc_size = 768
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_attention_heads = 12
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_fc_layers = 3
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_size_per_head = 128
+[2025-08-17 10:52:28] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_type = first_token_transform
+[2025-08-17 10:52:30] - [TaskForTextSimilarity.py][74] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-08-17 10:52:31] - [TaskForTextSimilarity.py][113] -INFO: 使用设备: cuda:0
+[2025-08-17 10:52:31] - [TaskForTextSimilarity.py][114] -INFO: CUDA是否可用: True
+[2025-08-17 10:52:31] - [TaskForTextSimilarity.py][116] -INFO: GPU数量: 1
+[2025-08-17 10:52:31] - [TaskForTextSimilarity.py][117] -INFO: 当前GPU名称: NVIDIA GeForce RTX 2050
+[2025-08-17 10:52:31] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:52:31] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_test_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:52:31] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.113s
+[2025-08-17 10:52:31] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:52:31] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_train_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:52:39] - [data_helpers.py][143] -INFO: 数据预处理一共耗时7.813s
+[2025-08-17 10:52:39] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 10:52:39] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\BertWithPretrained-main\data\similardata\cache_dev_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 10:52:40] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.698s
+[2025-08-17 10:52:41] - [TaskForTextSimilarity.py][211] -INFO: Epoch: 0, Batch[0/2681], Train loss :0.947
+[2025-08-17 10:53:00] - [TaskForTextSimilarity.py][211] -INFO: Epoch: 0, Batch[10/2681], Train loss :1.202
+[2025-08-17 11:41:42] - [BertConfig.py][73] -INFO: 成功导入BERT配置文件 D:\4_Study\BertWithPretrained-main\bert_base_chinese\config.json
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][59] -INFO:  ### 将当前配置打印到日志文件中 
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### project_dir = D:\4_Study\BertWithPretrained-main
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### dataset_dir = D:\4_Study\BertWithPretrained-main\data\similardata
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pretrained_model_dir = D:\4_Study\BertWithPretrained-main\bert_base_chinese
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_path = D:\4_Study\BertWithPretrained-main\bert_base_chinese\vocab.txt
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### device = cuda:0
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### train_file_path = D:\4_Study\BertWithPretrained-main\data\similardata\train.csv
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### val_file_path = D:\4_Study\BertWithPretrained-main\data\similardata\dev.csv
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### test_file_path = D:\4_Study\BertWithPretrained-main\data\similardata\test.csv
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### model_save_dir = D:\4_Study\BertWithPretrained-main\cache
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### logs_save_dir = D:\4_Study\BertWithPretrained-main\logs
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### split_sep = ,
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### is_sample_shuffle = True
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### batch_size = 32
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### learning_rate = 1e-06
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### max_sen_len = None
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### num_labels = 1
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### epochs = 10
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### model_val_per_epoch = 2
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### vocab_size = 21128
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_size = 768
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### num_hidden_layers = 12
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### num_attention_heads = 12
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_act = gelu
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### intermediate_size = 3072
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pad_token_id = 0
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### hidden_dropout_prob = 0.1
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### attention_probs_dropout_prob = 0.1
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### max_position_embeddings = 512
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### type_vocab_size = 2
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### initializer_range = 0.02
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### directionality = bidi
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_fc_size = 768
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_attention_heads = 12
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_num_fc_layers = 3
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_size_per_head = 128
+[2025-08-17 11:41:42] - [TaskForTextSimilarity.py][61] -INFO: ### pooler_type = first_token_transform
+[2025-08-17 11:41:44] - [TaskForTextSimilarity.py][74] -INFO: ## 成功加载BERT预训练权重（忽略不匹配的键）
+[2025-08-17 11:41:45] - [TaskForTextSimilarity.py][113] -INFO: 使用设备: cuda:0
+[2025-08-17 11:41:45] - [TaskForTextSimilarity.py][114] -INFO: CUDA是否可用: True
+[2025-08-17 11:41:45] - [TaskForTextSimilarity.py][116] -INFO: GPU数量: 1
+[2025-08-17 11:41:45] - [TaskForTextSimilarity.py][117] -INFO: 当前GPU名称: NVIDIA GeForce RTX 2050
+[2025-08-17 11:41:45] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 11:41:45] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\similardata\cache_test_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 11:41:45] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.119s
+[2025-08-17 11:41:45] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 11:41:45] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\similardata\cache_train_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 11:41:53] - [data_helpers.py][143] -INFO: 数据预处理一共耗时7.906s
+[2025-08-17 11:41:53] - [data_helpers.py][123] -INFO:  ## 索引预处理缓存文件的参数为：['max_sen_len']
+[2025-08-17 11:41:53] - [data_helpers.py][139] -INFO: 缓存文件 D:\4_Study\BertWithPretrained-main\data\similardata\cache_dev_max_sen_lenNone.pt 存在，直接载入缓存文件！
+[2025-08-17 11:41:54] - [data_helpers.py][143] -INFO: 数据预处理一共耗时0.679s
+[2025-08-17 11:41:55] - [TaskForTextSimilarity.py][211] -INFO: Epoch: 0, Batch[0/2681], Train loss :0.935
+[2025-08-17 11:42:00] - [TaskForTextSimilarity.py][211] -INFO: Epoch: 0, Batch[10/2681], Train loss :0.863
+[2025-08-17 11:42:06] - [TaskForTextSimilarity.py][211] -INFO: Epoch: 0, Batch[20/2681], Train loss :0.868
